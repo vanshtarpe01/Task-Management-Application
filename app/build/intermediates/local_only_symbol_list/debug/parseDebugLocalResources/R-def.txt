@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+id btnAddTask
+id btnComplete
+id btnDelete
+id btnEdit
+id btnSaveTask
+id etTaskDescription
+id etTaskTitle
+id recyclerViewTasks
+id tvAppTitle
+id tvEmptyMessage
+id tvScreenTitle
+id tvTaskDescription
+id tvTaskStatus
+id tvTaskTitle
+layout activity_add_task
+layout activity_main
+layout item_task
+string app_name
+style Theme.MyTasks

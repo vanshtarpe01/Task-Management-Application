@@ -1,0 +1,7 @@
+com.example.taskmanager.app-pngs-0 D:\Task Management Application\app\build\generated\res\pngs\debug
+com.example.taskmanager.app-updated_navigation_xml-1 D:\Task Management Application\app\build\generated\updated_navigation_xml\debug
+com.example.taskmanager.app-packageDebugResources-2 D:\Task Management Application\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.taskmanager.app-packageDebugResources-3 D:\Task Management Application\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.taskmanager.app-debug-4 D:\Task Management Application\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.taskmanager.app-debug-5 D:\Task Management Application\app\src\debug\res
+com.example.taskmanager.app-main-6 D:\Task Management Application\app\src\main\res
